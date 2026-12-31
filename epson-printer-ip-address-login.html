@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epson Printer IP Address Login: Find It, Open It, Fix It</title>
+<meta name="description" content="Use an IP address for your Epson printer login: find the right number, open the settings page, handle browser warnings and stop it changing.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="note"><div class="wrap"><strong>Independent site.</strong> Not run by, linked to or approved by Epson. This is not a login page: never enter a password here.</div></div>
+<header><div class="wrap"><a class="brand" href="index.html">Printer Login Notes</a><nav><a href="index.html">Home</a><a href="blog.html" aria-current=page>Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a></nav></div></header>
+<main><div class="wrap">
+<div class="text">
+<h1>Epson printer IP address login</h1>
+<p class="lead">Find the right number, type it in the right place, and stop it from changing next week.</p>
+
+<p>A string of numbers such as 192.168.1.25 does not look like a web address, but for your printer it is one. Type it into a browser and a networked Epson printer can answer with its own settings page. No app or online account is needed.</p>
+<p>The method is simple, yet it goes wrong in small ways: an old address, the wrong network, or a search engine that takes over. This guide deals with each of those. Printer Login Notes is an independent troubleshooting information website, not an Epson site.</p>
+
+<h2>Why a printer has an IP address</h2>
+<p>Every device on your network needs an address, so that data reaches the right place. Your router normally hands these out automatically. The printer gets one when it joins your Wi-Fi or when you plug in a network cable.</p>
+<p>An IP-based Epson printer login works only inside that network. The address is private, which means that it has no meaning from a café or over mobile data. This is a good thing, as it keeps the settings page away from strangers.</p>
+<h3>What a normal address looks like</h3>
+<ul>
+<li><strong>Starts with 192.168, or with 10.</strong> These are the usual ranges for home and office networks.</li>
+<li><strong>Starts with 172.16 to 172.31.</strong> Also a private range, and more common in offices.</li>
+<li><strong>Starts with 169.254.</strong> The printer did not get an address from the router. A login will probably fail until you fix that.</li>
+<li><strong>Shows 0.0.0.0.</strong> The printer is not connected to a network yet.</li>
+</ul>
+
+<h2>Four ways to find the address</h2>
+<h3>1. Print a network status sheet</h3>
+<p>This is the most reliable method, because the answer comes from the printer itself.</p>
+<ol>
+<li>Load plain paper.</li>
+<li>On the control panel, open Settings and find Network Settings. On some models it is inside General Settings.</li>
+<li>Open Network Status and choose to print the status sheet.</li>
+<li>Find the line for the IP address. Ignore the lines for the subnet mask and the default gateway, which look similar.</li>
+</ol>
+<p>Mixing up those lines is a common mistake. The default gateway is normally your router, so entering it opens the router's login page instead of the printer's.</p>
+<h3>2. Look on the printer's screen</h3>
+<p>Many models show the address in the network status menu without printing it. This saves paper if the screen is large enough to read.</p>
+<h3>3. Check the router</h3>
+<p>Log in to your router and open its list of connected devices. The printer may appear by its model name, or by a name that starts with EPSON. This also works when the printer's screen is broken.</p>
+<h3>4. Ask your computer</h3>
+<p>If the printer is already installed over the network, open its properties on your computer and look for a port or location entry. It may show the address. Compare it with the printer, because a computer can hold on to an old one.</p>
+
+<h2>Log in with the IP address</h2>
+<ol>
+<li>Check that your computer or phone is on the same network as the printer. On a phone, turn off mobile data for the moment.</li>
+<li>Open a new browser tab.</li>
+<li>Click in the address bar at the very top, not in a search box on the page.</li>
+<li>Type the numbers with dots between them and no spaces.</li>
+<li>Press Enter and wait. A sleeping printer may take a few seconds to answer.</li>
+<li>When the settings page appears, select the login option.</li>
+<li>Enter the administrator password. On many recent models it is the serial number on the printer's label, unless somebody changed it.</li>
+</ol>
+<p>If your browser shows search results instead of the page, type http:// in front of the numbers and try again. The printer may then move you to a secure https:// page by itself.</p>
+
+<h2>About the security warning</h2>
+<p>You may see a message that the connection is not private. Epson explains that its printers use a self-signed certificate, and that this can cause a warning. The browser cannot check the certificate with an outside authority, because the printer made it itself.</p>
+<p>Before you continue, check two things:</p>
+<ul>
+<li>The address bar shows exactly the number you found on the printer.</li>
+<li>You are on your own trusted network, not on public Wi-Fi.</li>
+</ul>
+<p>If both are true, you can use the browser's advanced option to go on. Do not form the habit of clicking past this warning elsewhere. On a shopping, banking or email site it is a reason to leave.</p>
+
+<h2>When the address does not open</h2>
+<h3>Rule out the network first</h3>
+<p>Compare the first three groups of numbers in the printer's address with those of your computer. On most home networks they match. If the printer is 192.168.1.25 and your computer is 192.168.0.14, they are probably on different networks. This often happens with two routers, a range extender or guest Wi-Fi.</p>
+<h3>Test whether the printer answers</h3>
+<p>On a computer, open a command window and type <strong>ping</strong>, a space, and the printer's address. Replies mean that the printer can be reached, so look at the browser next. No reply suggests a network problem, although some networks block ping.</p>
+<h3>Look for a changed address</h3>
+<p>Print a fresh status sheet. If the number is new, update your bookmark. An Epson printer login that worked last month and fails today is very often caused by this.</p>
+<h3>Restart in the right order</h3>
+<ol>
+<li>Turn off the printer.</li>
+<li>Restart the router, and wait until its internet light is steady.</li>
+<li>Turn on the printer, and give it two minutes to reconnect.</li>
+<li>Check the address once more, and try the page.</li>
+</ol>
+<h3>Check for a VPN</h3>
+<p>A VPN may send all your traffic elsewhere, so your computer cannot see local devices. Disconnect it for a moment. On a work computer, ask your IT team first.</p>
+<h3>Check for isolation on the router</h3>
+<p>Some routers have a setting that stops wireless devices from seeing each other. It may be called client isolation or AP isolation. Guest networks usually have it switched on. Move the printer and computer to the main network, or change the setting if you manage the router.</p>
+
+<h2>Stop the address from changing</h2>
+<p>Routers lend addresses for a limited time, so a printer can wake up with a new one. You have two ways to prevent that.</p>
+<h3>Reserve it in the router</h3>
+<p>This is the better choice for most homes.</p>
+<ol>
+<li>Log in to the router and find the DHCP or LAN settings.</li>
+<li>Look for address reservation, which some brands call static lease.</li>
+<li>Choose the printer from the device list and save the reservation.</li>
+<li>Restart the printer, then confirm its address.</li>
+</ol>
+<h3>Set it on the printer</h3>
+<p>You can also enter a manual address in the printer's network settings. It must be in the right range, and outside the pool that the router gives out. A mistake can take the printer off the network, so write down the original settings first. In an office, ask your administrator for an address.</p>
+<p>After either change, bookmark the page with a clear name such as "Upstairs printer settings". Your next Epson printer login will then be a single click.</p>
+
+<h2>Keep IP access private</h2>
+<ul>
+<li>Do not open a router port so that you can reach the printer from outside. Use Epson's online services for remote printing instead.</li>
+<li>Replace the default administrator password. The steps are in <a href="change-epson-printer-password.html">how to change your password</a>.</li>
+<li>Do not post a status sheet online. It can contain your network name and other details.</li>
+<li>Remember that a genuine Epson printer login by IP address never asks for a bank card or a payment.</li>
+</ul>
+
+<h2>Example: finding a printer that has moved</h2>
+<p>Here is how the pieces fit together. Asha replaces her old router on Saturday. On Monday, her bookmark for the printer does not open, although the printer's Wi-Fi light is on.</p>
+<ol>
+<li>She prints a network status sheet. The address now starts with 192.168.0, while her bookmark starts with 192.168.1.</li>
+<li>She understands why: the new router uses a different range, so every device has a new address.</li>
+<li>She types the new number into the address bar, and the page opens.</li>
+<li>Her computer still cannot print, because its printer port points to the old number. She removes the printer from the computer and adds it again.</li>
+<li>She reserves the new address in the router and updates her bookmark.</li>
+</ol>
+<p>Nothing was broken, and she did not need a password reset. If your Epson printer login stopped working on the day you changed your router or internet provider, begin with the same first step.</p>
+
+<h2>What to write down once you are in</h2>
+<p>A few notes now make the next problem easier to solve. Keep them somewhere private:</p>
+<ul>
+<li>the printer's model name and serial number</li>
+<li>its IP address, and whether that is reserved or manual</li>
+<li>its MAC address, which some routers need for a reservation</li>
+<li>the name of the network it uses</li>
+<li>the date you last changed the administrator password, but not the password itself.</li>
+</ul>
+<p>Store the password separately in a password manager. If you look after printers for relatives, a note like this for each home means that you can guide them through an Epson printer login over the phone, without asking them to read out every line of a status sheet.</p>
+
+<h2>A word about IPv6 addresses</h2>
+<p>Your status sheet may also list a much longer address with letters, numbers and colons. This is an IPv6 address. It is normal and does not mean that anything is wrong. For a home Epson printer login, use the shorter IPv4 address with three dots. It is easier to type, and browsers need square brackets around the longer kind.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Do all Epson printers have an IP address?</h3>
+<p>Only those connected to a network have one. A printer that uses only a USB cable does not.</p>
+<h3>Can I use the IP address from outside my home?</h3>
+<p>No. It is private to your network. To print from elsewhere, check whether your model supports Epson Connect.</p>
+<h3>Why does the address open my router's page?</h3>
+<p>You probably typed the default gateway from the status sheet. Use the line labelled IP address.</p>
+<h3>Should I type http or https?</h3>
+<p>Start with the numbers alone. If the browser runs a search, add http:// in front. Many models then switch to https:// automatically.</p>
+<h3>Is the IP address the same as the MAC address?</h3>
+<p>No. A MAC address identifies the network hardware, and contains pairs of letters and numbers. You cannot open the settings page with it.</p>
+<h3>Can I do this on a phone?</h3>
+<p>Yes, if the phone is on the same Wi-Fi network. Turning the phone sideways makes the page easier to read.</p>
+<h3>Will the address change after a power cut?</h3>
+<p>It can. A reservation in the router prevents it in most cases.</p>
+<h3>What if two printers show the same address?</h3>
+<p>That is an address conflict, and both may drop offline. Restart both. If one was given a manual address, set it back to automatic or choose a free one.</p>
+<h3>Does a login page mean the printer is online?</h3>
+<p>It shows that the printer is on your local network. It does not prove that the internet connection works.</p>
+
+<h2>Quick recap</h2>
+<p>Get the number from the printer, type it into the address bar on the same network, and check it before you accept a certificate warning. If nothing opens, print a new status sheet before you change anything else. Finally, reserve the address, so that your Epson printer login stays in one place.</p>
+<p><strong>About this guide:</strong> Printer Login Notes is an independent website and is not affiliated with Epson or any router maker. Menu names differ between models.</p>
+<p><a href="blog.html">All guides</a></p>
+</div>
+</div></main>
+<footer><div class="wrap">Printer Login Notes is an independent guide. Epson is a trademark of Seiko Epson Corporation, used here only to name the printers the articles are about.</div></footer>
+</body>
+</html>
